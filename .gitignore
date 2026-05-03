@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+results/
+results_rossler/
+figures/
+data/
+*.egg-info/
+.venv/
